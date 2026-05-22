@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RITMIC // Minimalist Neon Rhythm Game</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;700;900&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <div id="app">
+      <!-- Game canvas is mounted here -->
+    </div>
+    
+    <!-- Autoplay Start Screen Overlay -->
+    <div id="start-overlay" class="overlay">
+      <div class="overlay-content">
+        <h1 class="title">RITMIC</h1>
+        <p class="subtitle">NEON TUNNEL RHYTHM PROTO</p>
+        
+        <div class="controls-guide">
+          <div class="key-bind">
+            <span class="key">D</span>
+            <span class="label">LEFT LANE</span>
+          </div>
+          <div class="key-bind">
+            <span class="key">K</span>
+            <span class="label">RIGHT LANE</span>
+          </div>
+        </div>
+
+        <button id="start-button" class="neon-btn">INITIALIZE CORE SYSTEM</button>
+        <p class="audio-warning">Ensure audio is enabled. Best experienced with headphones.</p>
+      </div>
+    </div>
+
+    <!-- Game Over Overlay (Hidden initially) -->
+    <div id="game-over-overlay" class="overlay hidden">
+      <div class="overlay-content">
+        <h2 class="title" id="game-over-title">SYSTEM OFFLINE</h2>
+        <div class="stats-grid">
+          <div class="stat-box">
+            <span class="stat-val" id="final-score">000,000</span>
+            <span class="stat-lbl">SCORE</span>
+          </div>
+          <div class="stat-box">
+            <span class="stat-val" id="final-accuracy">0.0%</span>
+            <span class="stat-lbl">ACCURACY</span>
+          </div>
+          <div class="stat-box">
+            <span class="stat-val" id="max-combo">0</span>
+            <span class="stat-lbl">MAX COMBO</span>
+          </div>
+        </div>
+        <button id="restart-button" class="neon-btn">RE-INITIALIZE</button>
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
